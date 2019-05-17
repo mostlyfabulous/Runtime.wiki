@@ -4,11 +4,17 @@
 - [ ] Project Description: Write 3-5 sentences on your project topic. (try to address all points
 below)
     * Who is it for?
+      - People who want to schedule runs
     * What will it do? (What "human activity" will it support?)
+      - Schedule runs depending on weather, time of day, a person's schedule and other user preferences
     * What type of data will it store?
+      - User's run preferences, completed run data?, 
     * What will users be able to do with this data?
-    * What is some additional functionality you can add/remove based on time
-constraints?
+      - Track performance?
+    * What is some additional functionality you can add/remove based on time constraints?
+      - Integrate Google Maps data to get transit times and distance for better scheduling based on current location
+      - Integrate a user's to-do list to suggest other tasks/places they can accomplish given their location and long the task might take?
+
 - [ ] Project task requirements:
     * 3-5 minimal requirements (will definitely complete)
     * 3-7 "standard" requirements (will most likely complete)
