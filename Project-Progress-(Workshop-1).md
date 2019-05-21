@@ -17,8 +17,15 @@ below)
 
 - [ ] Project task requirements:
     * 3-5 minimal requirements (will definitely complete)
+      - UI can save and load user data (runs, preferences, etc...) to relevant database tables
+      - Real time weather retrieved with REST protocols periodically (every hour?)
+      - Scheduling runs according to weather
+      - Create a pretty interface overlaying the time blocks to illustrate the weather conditions. 
     * 3-7 "standard" requirements (will most likely complete)
+      - Scheduling runs according to user's schedule on top of other constraints
+      - Show a map in the UI based on the user's location (home city? minimal requirement will assume location to be Vancouver)
     * 2-3 stretch requirements (hope to complete 1!)
+      - Scheduling runs according to destinations, taking into account the time & transit options it takes to get there (e.g. using the translink API to estimate the travel time to a destination where you want to run). 
 - [ ] Pick 2 of your minimal requirements and break each of them down into ~2-5 smaller tasks!
     * This will help you divide up work among your teammates
 - [ ] Finally, draw 2-3 rough sketch prototypes of some key tasks of your app. Sketch these physically on paper and then scan and add to your repo.
