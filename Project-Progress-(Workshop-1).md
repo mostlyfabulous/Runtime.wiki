@@ -20,12 +20,16 @@ below)
       - UI can save and load user data (runs, preferences, etc...) to relevant database tables
       - Real time weather retrieved with REST protocols periodically (every hour?)
       - Scheduling runs according to weather
-      - Create a pretty interface overlaying the time blocks to illustrate the weather conditions. 
+      - Create a visualization overlaying the time blocks to illustrate the weather conditions. 
+      - User history page: view history, edit actual time taken to run, rate runs (shows optimal weather user likes to run in).
     * 3-7 "standard" requirements (will most likely complete)
-      - Scheduling runs according to user's schedule on top of other constraints
+      - Scheduling runs according to user's schedule on top of other constraints - add Google Calendar/ users manually add their own schedule
       - Show a map in the UI based on the user's location (home city? minimal requirement will assume location to be Vancouver)
+      - Users can store and edit their preferences (some like running in the rain, or when it's below 10 degrees) - used to rate weather conditions in the scheduler.
     * 2-3 stretch requirements (hope to complete 1!)
-      - Scheduling runs according to destinations, taking into account the time & transit options it takes to get there (e.g. using the translink API to estimate the travel time to a destination where you want to run). 
+      - Interval scheduling! We suggest optimal times to run - user give duration.
+      - Explore: show weather in different areas (e.g. it's raining in UBC but not downtown). 
 - [ ] Pick 2 of your minimal requirements and break each of them down into ~2-5 smaller tasks!
     * This will help you divide up work among your teammates
+      - 
 - [ ] Finally, draw 2-3 rough sketch prototypes of some key tasks of your app. Sketch these physically on paper and then scan and add to your repo.
