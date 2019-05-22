@@ -26,6 +26,7 @@ below)
       - Scheduling runs according to user's schedule on top of other constraints - add Google Calendar/ users manually add their own schedule
       - Show a map in the UI based on the user's location (home city? minimal requirement will assume location to be Vancouver)
       - Users can store and edit their preferences (some like running in the rain, or when it's below 10 degrees) - used to rate weather conditions in the scheduler.
+      - Display user history as a calendar [example](https://fullcalendar.io/).
     * 2-3 stretch requirements (hope to complete 1!)
       - Interval scheduling! We suggest optimal times to run - user give duration.
       - Explore: show weather in different areas (e.g. it's raining in UBC but not downtown). 
