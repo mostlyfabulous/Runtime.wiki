@@ -5,7 +5,7 @@
   - users can rate runs
 # Second Iteration
 * **Page 1**:
-  - how low/high temperatures
+  ## - how low/high temperatures
   - allow selection of preferences (sunny/cloudy)
 # Third Iteration - add preferences
 * **Page 0**: support multiple users (log-in page and in database)
