@@ -1,6 +1,6 @@
 **user info** = {id, username, name, password}
 
-**weather data** = openweathermaps.com API response
+**weather data** = {<API response from openweathermaps.com>}
 
 **calendar** = using Calendar.js
 
