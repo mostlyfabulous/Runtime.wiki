@@ -1,4 +1,4 @@
-Welcome to the CPSC436I-Project wiki!
+# General Notes
 
 Use this command to remove all references to the config file in every branch as well as delete the file (will not delete file locally). Remember to add the config.js file to your .gitignore file.
 
