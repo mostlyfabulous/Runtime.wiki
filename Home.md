@@ -8,4 +8,5 @@ Use this command to remove all references to the config file in every branch as 
 Using React transitions (https://reactjs.org/docs/animation.html) is neat but has issues when component unmounts and transitions out, see: https://github.com/reactjs/react-transition-group/issues/303
 
 How to delete 'x' weather events that meet a query:
-db.weather.find({start: {$eq: "2020-07-07T00:00:00-07:00"}}).limit(x).toArray().forEach( doc => { db.weather.remove({_id:doc._id})})
+```
+db.weather.find({start: {$eq: "2020-07-07T00:00:00-07:00"}}).limit(x).toArray().forEach( doc => { db.weather.remove({_id:doc._id})})```
