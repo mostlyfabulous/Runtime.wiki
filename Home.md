@@ -14,6 +14,6 @@ toArray().forEach( doc => {
 db.weather.remove({_id:doc._id})
 })
 ```
-How to backup a collection to json file:
+How to backup a collection to json file (run mongoexport in the command line):
 
 ```mongoexport --uri <URI> --collection <collection name> --out fileName.json```
