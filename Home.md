@@ -17,3 +17,10 @@ db.weather.remove({_id:doc._id})
 How to backup a collection to json file (run mongoexport in the command line):
 
 ```mongoexport --uri <URI> --collection <collection name> --out fileName.json```
+
+How to update the fields of every record to change the type (note there are different integer codes for the field type):
+
+```
+db.weather.find({start: {$type: 2  } } ).forEach( function(doc) {
+doc.start = new Date(doc.start); db.weather.save(doc); })
+```
