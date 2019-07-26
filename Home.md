@@ -18,6 +18,10 @@ How to backup a collection to json file (run mongoexport in the command line):
 
 ```mongoexport --uri <URI> --collection <collection name> --out fileName.json```
 
+How to import a collection from a mongoexport-ed file (run mongoimport in the command line):
+
+```mongoimport --uri <URI> --collection <collection name> --file fileName.json  ```
+
 How to update the fields of every record to change the type (note there are different integer codes for the field type):
 
 ```
