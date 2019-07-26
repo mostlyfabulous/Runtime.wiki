@@ -9,4 +9,11 @@ Using React transitions (https://reactjs.org/docs/animation.html) is neat but ha
 
 How to delete 'x' weather events that meet a query:
 ```
-db.weather.find({start: {$eq: "2020-07-07T00:00:00-07:00"}}).limit(x).toArray().forEach( doc => { db.weather.remove({_id:doc._id})})
+db.weather.find({start: {$eq: "2020-07-07T00:00:00-07:00"}}).limit(x).
+toArray().forEach( doc => { 
+db.weather.remove({_id:doc._id})
+})
+```
+How to backup a collection to json file:
+
+```mongoexport --uri <URI> --collection <collection name> --out fileName.json```
